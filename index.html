@@ -413,7 +413,52 @@
     footer a { color: var(--accent); text-decoration: none; }
     footer a:hover { color: #93c5fd; }
 
+    /* NEW VERSION SIGN (beside logo) */
+    .logo-wrap { position: relative; }
+    .new-version-sign {
+      position: absolute;
+      top: 30px;
+      left: calc(50% + 135px);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding: 12px 18px;
+      background: linear-gradient(135deg, var(--accent2) 0%, #ea580c 100%);
+      color: #fff;
+      text-decoration: none;
+      text-align: left;
+      border: 2px solid #fff;
+      border-radius: 10px;
+      box-shadow: 0 10px 30px rgba(249, 115, 22, 0.35), 0 4px 12px rgba(0,0,0,0.5);
+      transform: rotate(-8deg);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      white-space: nowrap;
+      z-index: 2;
+    }
+    .new-version-sign:hover {
+      transform: rotate(-5deg) scale(1.05);
+      box-shadow: 0 14px 40px rgba(249, 115, 22, 0.5), 0 4px 12px rgba(0,0,0,0.5);
+    }
+    .nv-title {
+      font-size: 1.1rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .nv-sub { font-size: 0.85rem; font-weight: 600; opacity: 0.95; }
+
     /* RESPONSIVE */
+    @media (max-width: 900px) {
+      /* not enough room beside the logo: sit it underneath instead */
+      .new-version-sign {
+        position: static;
+        display: inline-flex;
+        margin: 0 auto 1.4rem;
+        transform: rotate(-3deg);
+        white-space: normal;
+      }
+      .new-version-sign:hover { transform: rotate(-1deg) scale(1.03); }
+    }
     @media (max-width: 700px) {
       .hero h2 { font-size: 2.4rem; }
       .header-inner { flex-direction: column; align-items: flex-start; }
@@ -442,7 +487,14 @@
   <!-- HERO -->
   <section class="hero">
     <div class="hero-inner">
-      <img src="https://raw.githubusercontent.com/HOTSPOTFACE/hotspot-face-manual/main/hotspotface_transparent_optimized.png" alt="Hotspot-Face" style="width:220px;height:auto;margin-bottom:1.2rem;display:block;margin-left:auto;margin-right:auto;">
+      <div class="logo-wrap">
+        <img src="https://raw.githubusercontent.com/HOTSPOTFACE/hotspot-face-manual/main/hotspotface_transparent_optimized.png" alt="Hotspot-Face" style="width:220px;height:auto;margin-bottom:1.2rem;display:block;margin-left:auto;margin-right:auto;">
+        <a href="https://hotspotface.github.io/shop/" class="new-version-sign">
+          <span class="nv-title">New Version Available</span>
+          <span class="nv-sub">✔ Supports both versions of Pi-Star</span>
+          <span class="nv-sub">✔ Over-the-air (OTA) updates</span>
+        </a>
+      </div>
       <div class="hero-eyebrow">Amateur Radio · DMR · Pi-Star</div>
       <h2>Real-Time DMR<br><span>Activity Monitor</span></h2>
       <p class="hero-sub">
