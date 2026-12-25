@@ -1,8 +1,8 @@
 {
-  "version": "2.0.3",
-  "url": "https://hotspotface.github.io/ota/HotspotFace-2.0.3.enc",
+  "version": "2.0.4",
+  "url": "https://hotspotface.github.io/ota/HotspotFace-2.0.4.enc",
   "size": 1315328,
-  "sha256": "d48216b209dedd9b9304d2041dcdcbcff1dae6925b415ecc4c3ef26d1dcbedf6",
-  "released": "2026-12-05",
-  "notes": "Fixes connection to older Pi-Star 4.x hotspots"
+  "sha256": "fabecd8efa5953ce453b0984ba781f399edf0262831365a76a80e86a85791705",
+  "released": "2026-12-25",
+  "notes": "Display settings: rotate screen 180; faster Pi-Star reconnect"
 }
