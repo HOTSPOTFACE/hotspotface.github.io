@@ -1,8 +1,8 @@
 {
-  "version": "2.0.4",
-  "url": "https://hotspotface.github.io/ota/HotspotFace-2.0.4.enc",
+  "version": "2.0.5",
+  "url": "https://hotspotface.github.io/ota/HotspotFace-2.0.5.enc",
   "size": 1315328,
-  "sha256": "fabecd8efa5953ce453b0984ba781f399edf0262831365a76a80e86a85791705",
-  "released": "2026-12-25",
-  "notes": "Display settings: rotate screen 180; faster Pi-Star reconnect"
+  "sha256": "236e0a5ecf8c001bc2bdae10bbdf445326072a436fb666af785b1e2e037f3e1a",
+  "released": "2026-12-26",
+  "notes": "Screen saver and sleep hours; UK time with BST"
 }
