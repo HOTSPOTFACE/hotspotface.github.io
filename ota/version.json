@@ -1,8 +1,8 @@
 {
-  "version": "2.0.5",
-  "url": "https://hotspotface.github.io/ota/HotspotFace-2.0.5.enc",
-  "size": 1315328,
-  "sha256": "236e0a5ecf8c001bc2bdae10bbdf445326072a436fb666af785b1e2e037f3e1a",
-  "released": "2026-12-26",
-  "notes": "Screen saver and sleep hours; UK time with BST"
+  "version": "2.0.7",
+  "url": "https://hotspotface.github.io/ota/HotspotFace-2.0.7.enc",
+  "size": 1380864,
+  "sha256": "b8f49b562111119fbdad79f2864c62a7d1b29c0320c8e46ca06b67f06a3766ec",
+  "released": "2026-12-27",
+  "notes": "New smooth look; bigger boxes and flag; restyled menus; permanent update notice; extra memory"
 }
