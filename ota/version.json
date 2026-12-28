@@ -1,8 +1,8 @@
 {
-  "version": "2.0.7",
-  "url": "https://hotspotface.github.io/ota/HotspotFace-2.0.7.enc",
-  "size": 1380864,
-  "sha256": "b8f49b562111119fbdad79f2864c62a7d1b29c0320c8e46ca06b67f06a3766ec",
-  "released": "2026-12-27",
-  "notes": "New smooth look; bigger boxes and flag; restyled menus; permanent update notice; extra memory"
+  "version": "2.0.8",
+  "url": "https://hotspotface.github.io/ota/HotspotFace-2.0.8.enc",
+  "size": 1446400,
+  "sha256": "b702042462e892df349f989804ac93f816c340fd5e9530bc927bd0c508576837",
+  "released": "2026-12-28",
+  "notes": "Tap the flag for Met Office weather; tap the name for last heard; name line fix"
 }
